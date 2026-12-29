@@ -1,0 +1,15 @@
+{
+	"fixed": {
+		"file_version": "0.0.1"
+	},
+	"info": {
+		"0409": {
+			"ProductVersion": "0.0.1",
+			"CompanyName": "My Company",
+			"FileDescription": "An open-source markdown editor",
+			"LegalCopyright": "(c) 2025, My Company",
+			"ProductName": "MarkPad",
+			"Comments": "Some Product Comments"
+		}
+	}
+}
